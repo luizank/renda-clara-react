@@ -1,0 +1,44 @@
+@import './App.css';
+
+.chart-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.chart-wrap .chart-svg {
+  height: 155px;
+}
+
+.history-chart-wrap .chart-svg {
+  height: 200px;
+}
+
+.chart-grid-line {
+  stroke: #e9eee8;
+  stroke-dasharray: 3 4;
+}
+
+.chart-axis-label {
+  fill: #8b978e;
+  font: 10px 'DM Sans', sans-serif;
+}
+
+.chart-area {
+  fill: rgba(35, 123, 85, 0.12);
+}
+
+.chart-primary-line {
+  fill: none;
+  stroke: #237b55;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chart-invested-line {
+  fill: none;
+  stroke: #9ab8a3;
+  stroke-width: 1.5;
+}
